@@ -33,7 +33,7 @@ asgiref==3.13.0
     #   django
     #   django-cors-headers
     #   social-auth-app-django
-astroid==4.3.4
+astroid==4.4.0
     # via
     #   -r requirements/test.txt
     #   pylint
@@ -57,7 +57,7 @@ billiard==4.3.2
     # via
     #   -r requirements/test.txt
     #   celery
-cachetools==8.0.3
+cachetools==8.0.5
     # via
     #   -r requirements/test.txt
     #   tox
@@ -122,11 +122,11 @@ colorama==0.4.6
     # via
     #   -r requirements/test.txt
     #   tox
-coverage[toml]==7.17.5
+coverage[toml]==7.18.0
     # via
     #   -r requirements/test.txt
     #   pytest-cov
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   -r requirements/test.txt
     #   pyjwt
@@ -155,7 +155,7 @@ distro==1.9.0
     # via
     #   -r requirements/test.txt
     #   openai
-django==5.2.19
+django==5.2.20
     # via
     #   -c requirements/common_constraints.txt
     #   -c requirements/constraints.txt
@@ -288,11 +288,11 @@ edx-toggles==6.1.2
     #   edx-auth-backends
 factory-boy==3.3.3
     # via -r requirements/test.txt
-faker==40.63.0
+faker==40.69.0
     # via
     #   -r requirements/test.txt
     #   factory-boy
-filelock==4.3.2
+filelock==4.3.3
     # via
     #   -r requirements/test.txt
     #   python-discovery
@@ -310,7 +310,7 @@ httpx==0.29.0
     # via
     #   -r requirements/test.txt
     #   openai
-idna==3.20
+idna==3.21
     # via
     #   -r requirements/test.txt
     #   anyio
@@ -378,7 +378,7 @@ mysqlclient==2.3.2
     # via
     #   -c requirements/common_constraints.txt
     #   -r requirements/test.txt
-narwhals==2.29.0
+narwhals==2.30.0
     # via
     #   -r requirements/test.txt
     #   scikit-learn
@@ -463,7 +463,7 @@ pyjwt[crypto]==2.15.1
     #   edx-drf-extensions
     #   edx-rest-api-client
     #   social-auth-core
-pylint==4.1.4
+pylint==4.1.5
     # via
     #   -r requirements/test.txt
     #   edx-lint
@@ -511,7 +511,7 @@ python-dateutil==2.9.0.post0
     #   -r requirements/test.txt
     #   analytics-python
     #   celery
-python-discovery==1.9.8
+python-discovery==1.9.10
     # via
     #   -r requirements/test.txt
     #   tox
@@ -596,7 +596,7 @@ sniffio==1.3.1
     # via
     #   -r requirements/test.txt
     #   openai
-snowballstemmer==3.1.1
+snowballstemmer==3.2.1
     # via sphinx
 social-auth-app-django==5.9.0
     # via
@@ -611,7 +611,7 @@ social-auth-core==4.9.1
     #   -r requirements/test.txt
     #   edx-auth-backends
     #   social-auth-app-django
-soupsieve==4.1.3
+soupsieve==4.1.4
     # via beautifulsoup4
 sphinx==9.1.1
     # via
@@ -664,7 +664,7 @@ tomlkit==0.15.3
     #   -r requirements/test.txt
     #   edx-lint
     #   pylint
-tox==4.67.17
+tox==4.67.20
     # via -r requirements/test.txt
 tqdm==4.70.1
     # via
@@ -707,15 +707,15 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-virtualenv==21.15.14
+virtualenv==21.16.0
     # via
     #   -r requirements/test.txt
     #   tox
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via
     #   -r requirements/test.txt
     #   prompt-toolkit
-xlsxwriter==3.3.4
+xlsxwriter==3.3.5
     # via -r requirements/test.txt
 zipp==4.1.2
     # via -r requirements/test.txt

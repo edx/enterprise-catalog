@@ -89,7 +89,7 @@ code-annotations==3.1.0
     # via
     #   -r requirements/base.txt
     #   edx-toggles
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   -r requirements/base.txt
     #   pyjwt
@@ -108,7 +108,7 @@ distro==1.9.0
     # via
     #   -r requirements/base.txt
     #   openai
-django==5.2.19
+django==5.2.20
     # via
     #   -r requirements/base.txt
     #   django-celery-results
@@ -210,7 +210,7 @@ edx-drf-extensions==10.11.0
     # via
     #   -r requirements/base.txt
     #   edx-rbac
-edx-opaque-keys==5.0.0
+edx-opaque-keys==5.0.1
     # via
     #   -r requirements/base.txt
     #   edx-drf-extensions
@@ -240,13 +240,13 @@ httpx==0.29.0
     # via
     #   -r requirements/base.txt
     #   openai
-idna==3.20
+idna==3.21
     # via
     #   -r requirements/base.txt
     #   anyio
     #   httpx
     #   requests
-inflection==0.5.1
+inflection==0.6.1
     # via
     #   -r requirements/base.txt
     #   drf-spectacular
@@ -286,7 +286,7 @@ monotonic==1.6
     #   analytics-python
 mysqlclient==2.3.2
     # via -r requirements/base.txt
-narwhals==2.29.0
+narwhals==2.31.0
     # via
     #   -r requirements/base.txt
     #   scikit-learn
@@ -353,7 +353,7 @@ python-dateutil==2.9.0.post0
     #   celery
 python-memcached==1.62
     # via -r requirements/production.in
-python-slugify==9.2.0
+python-slugify==9.2.1
     # via
     #   -r requirements/base.txt
     #   code-annotations
@@ -490,11 +490,11 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via
     #   -r requirements/base.txt
     #   prompt-toolkit
-xlsxwriter==3.3.4
+xlsxwriter==3.3.5
     # via -r requirements/base.txt
 zipp==4.1.2
     # via -r requirements/base.txt

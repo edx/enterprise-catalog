@@ -65,6 +65,6 @@ urlpatterns = [
     path('api/schema/swagger-ui/', spec_swagger_view.as_view(url_name='schema'), name='swaggger-ui'),
 ]
 
-if settings.DEBUG and os.environ.get('ENABLE_DJANGO_TOOLBAR', False):  # pragma: no cover
+if settings.DEBUG and os.environ.get('ENABLE_DJANGO_TOOLBAR'):  # pragma: no cover
     import debug_toolbar
     urlpatterns.append(path('__debug__/', include(debug_toolbar.urls)))

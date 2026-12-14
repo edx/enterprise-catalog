@@ -2946,7 +2946,7 @@ class CatalogQueryViewTests(APITestMixin):
         url = reverse('api:v1:get-content-filter-hash')
         test_query = json.dumps({"content_type": ["political", "unit", "market"]})
         response = self.client.generic('GET', url, content_type='application/json', data=test_query)
-        assert response.json() == '35584b583415a5bd4e51cc70d898a0eb'  # pylint: disable=no-member
+        assert response.json() == '35584b583415a5bd4e51cc70d898a0eb'
 
     def test_get_content_filter_hash_bad_query(self):
         """
@@ -2956,7 +2956,7 @@ class CatalogQueryViewTests(APITestMixin):
         test_query = 'bad query'
         response = self.client.generic('GET', url, content_type='application/json', data=test_query)
         err_detail = "Failed to parse catalog query: JSON parse error - Expecting value: line 1 column 1 (char 0)"
-        assert response.json() == {"detail": err_detail}  # pylint: disable=no-member
+        assert response.json() == {"detail": err_detail}
 
     def test_catalog_query_retrieve(self):
         """

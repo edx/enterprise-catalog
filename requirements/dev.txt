@@ -36,7 +36,7 @@ asgiref==3.13.0
     #   django
     #   django-cors-headers
     #   social-auth-app-django
-astroid==4.3.4
+astroid==4.4.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -62,7 +62,7 @@ build==1.6.1
     # via
     #   -r requirements/pip-tools.txt
     #   pip-tools
-cachetools==8.0.3
+cachetools==8.0.5
     # via
     #   -r requirements/test.txt
     #   tox
@@ -140,11 +140,11 @@ colorama==0.4.6
     # via
     #   -r requirements/test.txt
     #   tox
-coverage[toml]==7.17.5
+coverage[toml]==7.18.0
     # via
     #   -r requirements/test.txt
     #   pytest-cov
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -175,7 +175,7 @@ dill==0.4.1
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
     #   pylint
-distlib==0.4.4
+distlib==0.4.5
     # via
     #   -r requirements/test.txt
     #   virtualenv
@@ -184,7 +184,7 @@ distro==1.9.0
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
     #   openai
-django==5.2.19
+django==5.2.20
     # via
     #   -c requirements/common_constraints.txt
     #   -c requirements/constraints.txt
@@ -240,7 +240,7 @@ django-crum==0.7.9
     #   edx-django-utils
     #   edx-rbac
     #   edx-toggles
-django-debug-toolbar==8.0.0
+django-debug-toolbar==9.0.0
     # via -r requirements/dev.in
 django-dynamic-fixture==4.0.1
     # via -r requirements/test.txt
@@ -248,7 +248,7 @@ django-extensions==4.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
-django-import-export==4.4.6
+django-import-export==4.4.7
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -340,7 +340,7 @@ edx-lint==6.3.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
-edx-opaque-keys==5.0.0
+edx-opaque-keys==5.0.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -360,11 +360,11 @@ edx-toggles==6.1.2
     #   edx-auth-backends
 factory-boy==3.3.3
     # via -r requirements/test.txt
-faker==40.63.0
+faker==40.69.0
     # via
     #   -r requirements/test.txt
     #   factory-boy
-filelock==4.3.2
+filelock==4.5.1
     # via
     #   -r requirements/test.txt
     #   python-discovery
@@ -387,7 +387,7 @@ httpx==0.29.0
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
     #   openai
-idna==3.20
+idna==3.22
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -398,7 +398,7 @@ inflect==7.6.0
     # via
     #   -r requirements/dev.in
     #   jinja2-pluralize
-inflection==0.5.1
+inflection==0.6.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -452,7 +452,7 @@ kombu==5.7.0
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
     #   celery
-lxml[html-clean]==6.2.0
+lxml[html-clean]==6.2.1
     # via
     #   edx-i18n-tools
     #   lxml-html-clean
@@ -487,7 +487,7 @@ mysqlclient==2.3.2
     #   -c requirements/common_constraints.txt
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
-narwhals==2.29.0
+narwhals==2.31.0
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -509,7 +509,7 @@ openai==1.13.3
     #   -c requirements/constraints.txt
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
-openedx-atlas==0.7.2
+openedx-atlas==1.0.0
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -527,7 +527,7 @@ path==17.1.1
     # via edx-i18n-tools
 pip-tools==7.7.0
     # via -r requirements/pip-tools.txt
-platformdirs==4.14.9
+platformdirs==4.14.10
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -591,7 +591,7 @@ pyjwt[crypto]==2.15.1
     #   edx-drf-extensions
     #   edx-rest-api-client
     #   social-auth-core
-pylint==4.1.4
+pylint==4.2.0
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -619,7 +619,7 @@ pymemcache==4.0.0
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
-pymongo==4.20.2
+pymongo==4.20.3
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -629,7 +629,7 @@ pynacl==1.6.2
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
     #   edx-django-utils
-pyproject-api==1.12.6
+pyproject-api==1.13.0
     # via
     #   -r requirements/test.txt
     #   tox
@@ -653,14 +653,14 @@ python-dateutil==2.9.0.post0
     #   -r requirements/test.txt
     #   analytics-python
     #   celery
-python-discovery==1.9.8
+python-discovery==1.9.11
     # via
     #   -r requirements/test.txt
     #   tox
     #   virtualenv
 python-memcached==1.62
     # via -r requirements/dev.in
-python-slugify==9.2.0
+python-slugify==9.2.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -723,7 +723,7 @@ rules==3.5
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
-scikit-learn==1.9.1
+scikit-learn==1.10.0
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -756,7 +756,7 @@ sniffio==1.3.1
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
     #   openai
-snowballstemmer==3.1.1
+snowballstemmer==3.2.1
     # via
     #   -r requirements/quality.txt
     #   pydocstyle
@@ -813,14 +813,14 @@ tomlkit==0.15.3
     #   -r requirements/test.txt
     #   edx-lint
     #   pylint
-tox==4.67.17
+tox==4.68.3
     # via -r requirements/test.txt
 tqdm==4.70.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
     #   openai
-typeguard==4.6.1
+typeguard==4.7.0
     # via inflect
 typing-extensions==4.16.0
     # via
@@ -865,11 +865,11 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-virtualenv==21.15.14
+virtualenv==21.17.4
     # via
     #   -r requirements/test.txt
     #   tox
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -878,7 +878,7 @@ wheel==0.48.0
     # via
     #   -r requirements/pip-tools.txt
     #   pip-tools
-xlsxwriter==3.3.4
+xlsxwriter==3.3.5
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt

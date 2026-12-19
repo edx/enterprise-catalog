@@ -29,7 +29,7 @@ anyio==4.16.0
     #   -r requirements/test.txt
     #   httpx
     #   openai
-asgiref==3.13.0
+asgiref==3.14.0
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -248,7 +248,7 @@ django-extensions==4.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
-django-import-export==4.4.7
+django-import-export==4.4.8
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -271,7 +271,7 @@ django-simple-history==3.13.0
     #   -c requirements/constraints.txt
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
-django-waffle==5.0.0
+django-waffle==6.0.0
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -329,7 +329,7 @@ edx-django-utils==8.2.1
     #   edx-drf-extensions
     #   edx-rest-api-client
     #   edx-toggles
-edx-drf-extensions==10.11.0
+edx-drf-extensions==10.11.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -360,11 +360,11 @@ edx-toggles==6.1.2
     #   edx-auth-backends
 factory-boy==3.3.3
     # via -r requirements/test.txt
-faker==40.69.0
+faker==40.83.0
     # via
     #   -r requirements/test.txt
     #   factory-boy
-filelock==4.5.1
+filelock==4.7.0
     # via
     #   -r requirements/test.txt
     #   python-discovery
@@ -456,7 +456,7 @@ lxml[html-clean]==6.2.1
     # via
     #   edx-i18n-tools
     #   lxml-html-clean
-lxml-html-clean==0.4.7
+lxml-html-clean==0.4.8
     # via lxml
 markupsafe==3.0.4
     # via
@@ -527,7 +527,7 @@ path==17.1.1
     # via edx-i18n-tools
 pip-tools==7.7.0
     # via -r requirements/pip-tools.txt
-platformdirs==4.14.10
+platformdirs==4.16.0
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -629,7 +629,7 @@ pynacl==1.6.2
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
     #   edx-django-utils
-pyproject-api==1.13.0
+pyproject-api==1.14.2
     # via
     #   -r requirements/test.txt
     #   tox
@@ -653,7 +653,7 @@ python-dateutil==2.9.0.post0
     #   -r requirements/test.txt
     #   analytics-python
     #   celery
-python-discovery==1.9.11
+python-discovery==1.9.15
     # via
     #   -r requirements/test.txt
     #   tox
@@ -674,7 +674,7 @@ pytz==2026.6
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -683,7 +683,7 @@ pyyaml==6.0.4
     #   edx-django-release-util
     #   edx-i18n-tools
     #   responses
-redis==8.2.0
+redis==8.2.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -813,9 +813,9 @@ tomlkit==0.15.3
     #   -r requirements/test.txt
     #   edx-lint
     #   pylint
-tox==4.68.3
+tox==4.71.0
     # via -r requirements/test.txt
-tqdm==4.70.1
+tqdm==4.70.2
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -852,7 +852,7 @@ uritemplate==4.2.0
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
     #   drf-spectacular
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt
@@ -865,7 +865,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-virtualenv==21.17.4
+virtualenv==21.19.0
     # via
     #   -r requirements/test.txt
     #   tox
@@ -878,7 +878,7 @@ wheel==0.48.0
     # via
     #   -r requirements/pip-tools.txt
     #   pip-tools
-xlsxwriter==3.3.5
+xlsxwriter==3.3.7
     # via
     #   -r requirements/quality.txt
     #   -r requirements/test.txt

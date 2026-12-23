@@ -18,7 +18,7 @@ anyio==4.16.0
     # via
     #   httpx
     #   openai
-asgiref==3.13.0
+asgiref==3.14.0
     # via
     #   django
     #   django-cors-headers
@@ -125,7 +125,7 @@ django-crum==0.7.9
     #   edx-toggles
 django-extensions==4.1
     # via -r requirements/base.in
-django-import-export==4.4.7
+django-import-export==4.4.8
     # via -r requirements/base.in
 django-log-request-id==2.1.2
     # via -r requirements/base.in
@@ -140,7 +140,7 @@ django-simple-history==3.13.0
     # via
     #   -c requirements/constraints.txt
     #   -r requirements/base.in
-django-waffle==5.0.0
+django-waffle==6.0.0
     # via
     #   edx-django-utils
     #   edx-drf-extensions
@@ -176,7 +176,7 @@ edx-django-utils==8.2.1
     #   edx-drf-extensions
     #   edx-rest-api-client
     #   edx-toggles
-edx-drf-extensions==10.11.0
+edx-drf-extensions==10.11.1
     # via
     #   -r requirements/base.in
     #   edx-rbac
@@ -276,12 +276,12 @@ python3-openid==3.2.0
     # via social-auth-core
 pytz==2026.6
     # via -r requirements/base.in
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   code-annotations
     #   drf-spectacular
     #   edx-django-release-util
-redis==8.2.0
+redis==8.2.1
     # via -r requirements/base.in
 referencing==0.37.0
     # via
@@ -345,7 +345,7 @@ text-unidecode==1.3
     # via python-slugify
 threadpoolctl==3.8.0
     # via scikit-learn
-tqdm==4.70.1
+tqdm==4.70.2
     # via openai
 typing-extensions==4.16.0
     # via
@@ -364,7 +364,7 @@ tzlocal==5.4.5
     # via celery
 uritemplate==4.2.0
     # via drf-spectacular
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 vine==5.1.0
     # via
@@ -373,7 +373,7 @@ vine==5.1.0
     #   kombu
 wcwidth==0.9.6
     # via prompt-toolkit
-xlsxwriter==3.3.5
+xlsxwriter==3.3.7
     # via -r requirements/base.in
 zipp==4.1.2
     # via -r requirements/base.in

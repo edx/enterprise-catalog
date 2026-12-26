@@ -23,13 +23,13 @@ anyio==4.16.0
     #   -r requirements/base.txt
     #   httpx
     #   openai
-asgiref==3.13.0
+asgiref==3.14.0
     # via
     #   -r requirements/base.txt
     #   django
     #   django-cors-headers
     #   social-auth-app-django
-astroid==4.4.1
+astroid==4.4.2
     # via
     #   pylint
     #   pylint-celery
@@ -182,7 +182,7 @@ django-dynamic-fixture==4.0.1
     # via -r requirements/test.in
 django-extensions==4.1
     # via -r requirements/base.txt
-django-import-export==4.4.7
+django-import-export==4.4.8
     # via -r requirements/base.txt
 django-log-request-id==2.1.2
     # via -r requirements/base.txt
@@ -197,7 +197,7 @@ django-simple-history==3.13.0
     # via
     #   -c requirements/constraints.txt
     #   -r requirements/base.txt
-django-waffle==5.0.0
+django-waffle==6.0.0
     # via
     #   -r requirements/base.txt
     #   edx-django-utils
@@ -238,7 +238,7 @@ edx-django-utils==8.2.1
     #   edx-drf-extensions
     #   edx-rest-api-client
     #   edx-toggles
-edx-drf-extensions==10.11.0
+edx-drf-extensions==10.11.1
     # via
     #   -r requirements/base.txt
     #   edx-rbac
@@ -252,15 +252,15 @@ edx-rbac==3.1.0
     # via -r requirements/base.txt
 edx-rest-api-client==7.1.2
     # via -r requirements/base.txt
-edx-toggles==6.1.2
+edx-toggles==6.1.3
     # via
     #   -r requirements/base.txt
     #   edx-auth-backends
 factory-boy==3.3.3
     # via -r requirements/test.in
-faker==40.69.0
+faker==40.83.0
     # via factory-boy
-filelock==4.5.1
+filelock==4.7.0
     # via
     #   python-discovery
     #   tox
@@ -359,7 +359,7 @@ packaging==26.4
     #   pytest
     #   tox
     #   virtualenv
-platformdirs==4.14.10
+platformdirs==4.16.0
     # via
     #   pylint
     #   tox
@@ -393,7 +393,7 @@ pydantic-core==2.50.5
     # via
     #   -r requirements/base.txt
     #   pydantic
-pygments==2.21.0
+pygments==2.21.1
     # via pytest
 pyjwt[crypto]==2.15.1
     # via
@@ -403,7 +403,7 @@ pyjwt[crypto]==2.15.1
     #   edx-drf-extensions
     #   edx-rest-api-client
     #   social-auth-core
-pylint==4.2.0
+pylint==4.2.1
     # via
     #   edx-lint
     #   pylint-celery
@@ -427,7 +427,7 @@ pynacl==1.6.2
     # via
     #   -r requirements/base.txt
     #   edx-django-utils
-pyproject-api==1.13.0
+pyproject-api==1.14.2
     # via tox
 pytest==9.2.0
     # via
@@ -442,7 +442,7 @@ python-dateutil==2.9.0.post0
     #   -r requirements/base.txt
     #   analytics-python
     #   celery
-python-discovery==1.9.11
+python-discovery==1.9.16
     # via
     #   tox
     #   virtualenv
@@ -456,14 +456,14 @@ python3-openid==3.2.0
     #   social-auth-core
 pytz==2026.6
     # via -r requirements/base.txt
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   -r requirements/base.txt
     #   code-annotations
     #   drf-spectacular
     #   edx-django-release-util
     #   responses
-redis==8.2.0
+redis==8.2.1
     # via -r requirements/base.txt
 referencing==0.37.0
     # via
@@ -486,7 +486,7 @@ requests-oauthlib==2.0.0
     #   social-auth-core
 responses==0.26.3
     # via -r requirements/test.in
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   -r requirements/base.txt
     #   jsonschema
@@ -559,9 +559,9 @@ tomlkit==0.15.3
     # via
     #   edx-lint
     #   pylint
-tox==4.68.3
+tox==4.71.1
     # via -r requirements/test.in
-tqdm==4.70.1
+tqdm==4.70.2
     # via
     #   -r requirements/base.txt
     #   openai
@@ -590,7 +590,7 @@ uritemplate==4.2.0
     # via
     #   -r requirements/base.txt
     #   drf-spectacular
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   -r requirements/base.txt
     #   requests
@@ -601,13 +601,13 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-virtualenv==21.17.4
+virtualenv==21.19.0
     # via tox
 wcwidth==0.9.6
     # via
     #   -r requirements/base.txt
     #   prompt-toolkit
-xlsxwriter==3.3.5
+xlsxwriter==3.3.7
     # via -r requirements/base.txt
 zipp==4.1.2
     # via -r requirements/base.txt

@@ -21,7 +21,7 @@ anyio==4.16.0
     #   -r requirements/base.txt
     #   httpx
     #   openai
-asgiref==3.13.0
+asgiref==3.14.0
     # via
     #   -r requirements/base.txt
     #   django
@@ -152,7 +152,7 @@ django-crum==0.7.9
     #   edx-toggles
 django-extensions==4.1
     # via -r requirements/base.txt
-django-import-export==4.4.7
+django-import-export==4.4.8
     # via -r requirements/base.txt
 django-log-request-id==2.1.2
     # via -r requirements/base.txt
@@ -165,7 +165,7 @@ django-modeltranslation==0.20.6
     # via -r requirements/base.txt
 django-simple-history==3.13.0
     # via -r requirements/base.txt
-django-waffle==5.0.0
+django-waffle==6.0.0
     # via
     #   -r requirements/base.txt
     #   edx-django-utils
@@ -206,7 +206,7 @@ edx-django-utils==8.2.1
     #   edx-drf-extensions
     #   edx-rest-api-client
     #   edx-toggles
-edx-drf-extensions==10.11.0
+edx-drf-extensions==10.11.1
     # via
     #   -r requirements/base.txt
     #   edx-rbac
@@ -218,7 +218,7 @@ edx-rbac==3.1.0
     # via -r requirements/base.txt
 edx-rest-api-client==7.1.2
     # via -r requirements/base.txt
-edx-toggles==6.1.2
+edx-toggles==6.1.3
     # via
     #   -r requirements/base.txt
     #   edx-auth-backends
@@ -363,14 +363,14 @@ python3-openid==3.2.0
     #   social-auth-core
 pytz==2026.6
     # via -r requirements/base.txt
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   -r requirements/base.txt
     #   -r requirements/production.in
     #   code-annotations
     #   drf-spectacular
     #   edx-django-release-util
-redis==8.2.0
+redis==8.2.1
     # via -r requirements/base.txt
 referencing==0.37.0
     # via
@@ -390,7 +390,7 @@ requests-oauthlib==2.0.0
     # via
     #   -r requirements/base.txt
     #   social-auth-core
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   -r requirements/base.txt
     #   jsonschema
@@ -452,7 +452,7 @@ threadpoolctl==3.8.0
     # via
     #   -r requirements/base.txt
     #   scikit-learn
-tqdm==4.70.1
+tqdm==4.70.2
     # via
     #   -r requirements/base.txt
     #   openai
@@ -480,7 +480,7 @@ uritemplate==4.2.0
     # via
     #   -r requirements/base.txt
     #   drf-spectacular
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   -r requirements/base.txt
     #   requests
@@ -494,7 +494,7 @@ wcwidth==0.9.6
     # via
     #   -r requirements/base.txt
     #   prompt-toolkit
-xlsxwriter==3.3.5
+xlsxwriter==3.3.7
     # via -r requirements/base.txt
 zipp==4.1.2
     # via -r requirements/base.txt

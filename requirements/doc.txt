@@ -27,13 +27,13 @@ anyio==4.16.0
     #   -r requirements/test.txt
     #   httpx
     #   openai
-asgiref==3.13.0
+asgiref==3.14.0
     # via
     #   -r requirements/test.txt
     #   django
     #   django-cors-headers
     #   social-auth-app-django
-astroid==4.4.1
+astroid==4.4.2
     # via
     #   -r requirements/test.txt
     #   pylint
@@ -203,7 +203,7 @@ django-dynamic-fixture==4.0.1
     # via -r requirements/test.txt
 django-extensions==4.1
     # via -r requirements/test.txt
-django-import-export==4.4.7
+django-import-export==4.4.8
     # via -r requirements/test.txt
 django-log-request-id==2.1.2
     # via -r requirements/test.txt
@@ -218,7 +218,7 @@ django-simple-history==3.13.0
     # via
     #   -c requirements/constraints.txt
     #   -r requirements/test.txt
-django-waffle==5.0.0
+django-waffle==6.0.0
     # via
     #   -r requirements/test.txt
     #   edx-django-utils
@@ -268,7 +268,7 @@ edx-django-utils==8.2.1
     #   edx-drf-extensions
     #   edx-rest-api-client
     #   edx-toggles
-edx-drf-extensions==10.11.0
+edx-drf-extensions==10.11.1
     # via
     #   -r requirements/test.txt
     #   edx-rbac
@@ -282,17 +282,17 @@ edx-rbac==3.1.0
     # via -r requirements/test.txt
 edx-rest-api-client==7.1.2
     # via -r requirements/test.txt
-edx-toggles==6.1.2
+edx-toggles==6.1.3
     # via
     #   -r requirements/test.txt
     #   edx-auth-backends
 factory-boy==3.3.3
     # via -r requirements/test.txt
-faker==40.69.0
+faker==40.83.0
     # via
     #   -r requirements/test.txt
     #   factory-boy
-filelock==4.5.1
+filelock==4.7.0
     # via
     #   -r requirements/test.txt
     #   python-discovery
@@ -408,7 +408,7 @@ packaging==26.4
     #   sphinx
     #   tox
     #   virtualenv
-platformdirs==4.14.10
+platformdirs==4.16.0
     # via
     #   -r requirements/test.txt
     #   pylint
@@ -446,7 +446,7 @@ pydantic-core==2.50.5
     #   pydantic
 pydata-sphinx-theme==0.20.0
     # via sphinx-book-theme
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   -r requirements/test.txt
     #   accessible-pygments
@@ -463,7 +463,7 @@ pyjwt[crypto]==2.15.1
     #   edx-drf-extensions
     #   edx-rest-api-client
     #   social-auth-core
-pylint==4.2.0
+pylint==4.2.1
     # via
     #   -r requirements/test.txt
     #   edx-lint
@@ -493,7 +493,7 @@ pynacl==1.6.2
     # via
     #   -r requirements/test.txt
     #   edx-django-utils
-pyproject-api==1.13.0
+pyproject-api==1.14.2
     # via
     #   -r requirements/test.txt
     #   tox
@@ -511,7 +511,7 @@ python-dateutil==2.9.0.post0
     #   -r requirements/test.txt
     #   analytics-python
     #   celery
-python-discovery==1.9.11
+python-discovery==1.9.16
     # via
     #   -r requirements/test.txt
     #   tox
@@ -526,7 +526,7 @@ python3-openid==3.2.0
     #   social-auth-core
 pytz==2026.6
     # via -r requirements/test.txt
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   -r requirements/test.txt
     #   code-annotations
@@ -535,7 +535,7 @@ pyyaml==6.0.4
     #   responses
 readme-renderer==46.0
     # via -r requirements/doc.in
-redis==8.2.0
+redis==8.2.1
     # via -r requirements/test.txt
 referencing==0.37.0
     # via
@@ -564,7 +564,7 @@ restructuredtext-lint==2.0.2
     # via doc8
 roman-numerals==4.1.0
     # via sphinx
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   -r requirements/test.txt
     #   jsonschema
@@ -611,7 +611,7 @@ social-auth-core==4.9.1
     #   -r requirements/test.txt
     #   edx-auth-backends
     #   social-auth-app-django
-soupsieve==4.1.4
+soupsieve==4.1.6
     # via beautifulsoup4
 sphinx==9.1.1
     # via
@@ -664,9 +664,9 @@ tomlkit==0.15.3
     #   -r requirements/test.txt
     #   edx-lint
     #   pylint
-tox==4.68.3
+tox==4.71.1
     # via -r requirements/test.txt
-tqdm==4.70.1
+tqdm==4.70.2
     # via
     #   -r requirements/test.txt
     #   openai
@@ -696,7 +696,7 @@ uritemplate==4.2.0
     # via
     #   -r requirements/test.txt
     #   drf-spectacular
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   -r requirements/test.txt
     #   requests
@@ -707,7 +707,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-virtualenv==21.17.4
+virtualenv==21.19.0
     # via
     #   -r requirements/test.txt
     #   tox
@@ -715,7 +715,7 @@ wcwidth==0.9.6
     # via
     #   -r requirements/test.txt
     #   prompt-toolkit
-xlsxwriter==3.3.5
+xlsxwriter==3.3.7
     # via -r requirements/test.txt
 zipp==4.1.2
     # via -r requirements/test.txt
